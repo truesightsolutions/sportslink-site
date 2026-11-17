@@ -276,18 +276,6 @@ footer .disc { flex-basis: 100%; font-size: 12px; color: var(--muted); }
 .legal .wrap { max-width: 760px; }
 .legal h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.08; }
 .legal .updated { margin-top: 10px; }
-.draftnote {
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
-  margin: 26px 0 8px;
-  padding: 16px 18px;
-  border: 1px solid var(--warn);
-  border-radius: var(--r-card);
-  background: color-mix(in srgb, var(--warn) 10%, transparent);
-}
-.draftnote svg { flex: none; width: 20px; height: 20px; color: var(--warn); margin-top: 1px; }
-.draftnote p { font-size: 13.5px; line-height: 1.55; }
 .legal section { padding: 0; border-top: 1px solid var(--line); margin-top: 32px; padding-top: 28px; }
 .legal section:first-of-type { border-top: 0; }
 .legal h2 { font-family: var(--font-h); font-weight: 600; font-size: 23px; line-height: 1.15; }
