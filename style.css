@@ -348,7 +348,7 @@ footer .disc { flex-basis: 100%; font-size: 12px; color: var(--muted); }
   background: #0E1310;
   color: #F3F6EF;
 }
-.hero-card img {
+.hero-card > img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -366,7 +366,9 @@ footer .disc { flex-basis: 100%; font-size: 12px; color: var(--muted); }
 .hero-copy .eyebrow { color: #23FD0A; }
 .hero-copy .body { color: rgba(243, 246, 239, .88); font-size: 20px; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 6px; }
-.hero-actions .soon { font-size: 14px; color: rgba(243, 246, 239, .8); }
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.stores img { display: block; height: 48px; width: auto; }
+.stores img.gp { height: 64px; margin: -8px; }
 
 /* ── four-step strip ─────────────────────────────────────────────── */
 
@@ -571,3 +573,4 @@ footer .disc { flex-basis: 100%; font-size: 12px; color: var(--muted); }
   * { transition-duration: .01ms !important; animation-duration: .01ms !important; }
   [data-reveal] { opacity: 1; transform: none; }
 }
+.closing .stores { justify-content: center; }
