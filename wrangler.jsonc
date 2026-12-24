@@ -3,7 +3,9 @@
   "name": "sportslink-site",
   "main": "worker.js",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true, "html_handling": "none" },
+  // run_worker_first is off: a request for a real file is answered from the assets directly (free, unlimited); the Worker
+  // runs only when no file matches ("/" and extensionless page names).
+  "assets": { "directory": ".", "binding": "ASSETS", "html_handling": "none" },
   "workers_dev": false,
   "routes": [
     { "pattern": "www.sportslink.in", "custom_domain": true },
