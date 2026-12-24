@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sportslink-site",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true, "html_handling": "none" },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "www.sportslink.in", "custom_domain": true },
+    { "pattern": "sportslink.in", "custom_domain": true },
+    { "pattern": "site-check.sportslink.in", "custom_domain": true }
+  ]
+}

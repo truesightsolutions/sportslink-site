@@ -1,0 +1,10 @@
+.git/
+.git
+.gitignore
+.assetsignore
+CNAME
+worker.js
+wrangler.jsonc
+.DS_Store
+node_modules
+.wrangler
