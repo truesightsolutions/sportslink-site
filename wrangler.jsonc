@@ -7,7 +7,6 @@
   "workers_dev": false,
   "routes": [
     { "pattern": "www.sportslink.in", "custom_domain": true },
-    { "pattern": "sportslink.in", "custom_domain": true },
-    { "pattern": "site-check.sportslink.in", "custom_domain": true }
+    { "pattern": "sportslink.in", "custom_domain": true }
   ]
 }
